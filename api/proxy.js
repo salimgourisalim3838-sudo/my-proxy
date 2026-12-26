@@ -37,9 +37,15 @@ export default async function handler(req, res) {
       "19780215": ""
     };
 const channels = {
-      "19780214": "https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/2155997443",
-      "19780215": "https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/235859680",
-      "19780216": "https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/1789195916 "
+     "19780214": "https://geil.to/live/resolve?language=en&url=https://geil.to/live/play/2155997443",
+      "19780215": "https://geil.to/live/resolve?language=en&url=https://geil.to/live/play/235859680",
+      "19780216": "https://geil.to/live/resolve?language=en&url=https://geil.to/live/play/1789195916",
+      "19780217": "https://geil.to/live/resolve?language=en&url=https://geil.to/live/play/1555669023",
+      "19780218": "https://geil.to/live/resolve?language=en&url=https://geil.to/live/play/1271051356",
+      "19780219": "https://geil.to/live/resolve?language=en&url=https://geil.to/live/play/2319769626",
+      "19780220": "https://geil.to/live/resolve?language=en&url=https://geil.to/live/play/1190060164",
+      "19780221": "https://geil.to/live/resolve?language=en&url=https://geil.to/live/play/2681139752",
+      "19780222": "https://geil.to/live/resolve?language=en&url=https://geil.to/live/play/1399124662"
     };
     const channelId = id || "1";
     const resolveUrl = channels[channelId];
