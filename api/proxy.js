@@ -34,7 +34,7 @@ export default async function handler(req, res) {
     // 2. قائمة القنوات المخفية (ضع روابطك هنا ولن يراها أحد)
     const channels = {
       "1": "https://geil.to",
-      "19780222": "https://geil.to"
+      "19780214": "https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/https://geil.to/live/play/play/2155997443"
     };
 
     const channelId = id || "1";
