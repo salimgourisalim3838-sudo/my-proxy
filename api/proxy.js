@@ -33,14 +33,17 @@ export default async function handler(req, res) {
 
     // 2. قائمة القنوات المخفية (ضع روابطك هنا ولن يراها أحد)
     const channels = {
-      "19780214": "https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/https://geil.to/live/play/play/2155997443",
-      "19780215": "https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/https://geil.to/live/play/play/235859680"
+      "": "",
+      "19780215": ""
     };
+const channels = {
+      "19780214": "https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/2155997443",
+      "19780215": "https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/235859680",
+      "19780216": "https%3A%2F%2Fgeil.to%2Flive%2Fresolve%3Flanguage%3Den%26url%3Dhttps://geil.to/live/play/1789195916 "
+    };
+    const channelId = id || "1";
+    const resolveUrl = channels[channelId];
 
-    const channelId = id || "19780214";
-    const resolveUrl = channels[channelId];
-const channelId = id || "19780215";
-    const resolveUrl = channels[channelId];
     if (!resolveUrl) {
       return res.status(404).send("القناة غير موجودة");
     }
